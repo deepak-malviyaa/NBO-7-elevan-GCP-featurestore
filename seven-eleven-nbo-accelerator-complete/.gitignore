@@ -1,0 +1,28 @@
+
+# Local Python & Node environments
+.venv/
+__pycache__/
+*.pyc
+node_modules/
+ui/shopper-ui/frontend/dist/
+
+# Local runtime state & secrets
+.env
+.env.*
+.demo_state.env
+.deploy_ui/
+*.json.key
+
+# Local Python & Node environments
+.venv/
+__pycache__/
+*.pyc
+node_modules/
+ui/shopper-ui/frontend/dist/
+
+# Local runtime state & secrets
+.env
+.env.*
+.demo_state.env
+.deploy_ui/
+*.json.key

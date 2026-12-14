@@ -1,0 +1,11 @@
+name: y_offer_redeemed_7d
+version: 1.0.0
+type: binary
+entity_grain: exposure_id
+positive_definition: redeemed_at >= exposed_at AND redeemed_at < exposed_at + 7 days
+anti_leakage_rule: feature_timestamp <= exposed_at
+forbidden_training_fields:
+  - redeemed_at
+  - post_exposure_clicks
+  - post_exposure_basket_additions
+  - post_exposure_purchases

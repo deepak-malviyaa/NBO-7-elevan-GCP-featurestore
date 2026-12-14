@@ -1,0 +1,52 @@
+project:
+  region: asia-south1
+  bigquery_location: asia-south1
+  offline_dataset: nbo_7eleven_mvp
+  bigtable_instance: nbo-7eleven-mvp
+  recommendation_table: recommendations
+
+data:
+  seed: 42
+  history_days: 90
+  customers: 1000
+  stores: 10
+  products: 50
+  offers: 10
+  transactions: 20000
+  exposures: 12000
+  candidates_per_customer: 5
+  control_percentage: 10
+
+noise:
+  label_flip_rate: 0.03
+  missing_optional_rate: 0.02
+  out_of_stock_rate: 0.05
+  cold_customer_rate: 0.10
+  duplicate_event_rate: 0.005
+  delayed_event_rate: 0.02
+
+features:
+  snapshot_frequency_days: 7
+  customer_max_age_hours: 24
+  session_max_age_seconds: 120
+  inventory_max_age_minutes: 15
+
+training:
+  target: y_offer_redeemed_7d
+  train_fraction: 0.67
+  validation_fraction: 0.17
+  random_seed: 42
+  minimum_rows: 5000
+
+promotion_gates:
+  minimum_pr_auc_improvement: 0.05
+  minimum_ndcg5_improvement: 0.03
+  minimum_offer_coverage: 0.50
+  maximum_segment_decline: 0.10
+  maximum_calibration_error: 0.10
+
+serving:
+  candidate_limit: 10
+  top_k: 3
+  prediction_timeout_seconds: 3
+  fallback_mode: affinity_baseline

@@ -1,0 +1,2 @@
+# Evaluation
+Primary classification metric: PR-AUC. Supporting: ROC-AUC, log loss, Brier score and expected calibration error. Business ranking: NDCG@5, Recall@5, Top-1 accuracy and offer coverage after sorting by redemption probability. Evaluate warm/cold customers, loyalty tiers, store formats, categories and head/tail offers. Compare prevalence, category-affinity and campaign-priority baselines. Only deploy a model passing configured gates.

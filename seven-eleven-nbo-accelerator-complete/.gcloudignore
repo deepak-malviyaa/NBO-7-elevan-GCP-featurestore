@@ -1,0 +1,8 @@
+.venv/
+**/node_modules/
+ui/shopper-ui/frontend/dist/
+.generated/
+.deploy_cf/
+.git/
+__pycache__/
+*.pyc

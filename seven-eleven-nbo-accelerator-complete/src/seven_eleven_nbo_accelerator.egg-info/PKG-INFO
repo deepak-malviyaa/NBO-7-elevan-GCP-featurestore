@@ -1,0 +1,39 @@
+Metadata-Version: 2.4
+Name: seven-eleven-nbo-accelerator
+Version: 0.1.0
+Requires-Python: >=3.11
+Requires-Dist: numpy<3,>=2
+Requires-Dist: pandas<3,>=2.2
+Requires-Dist: pyarrow<20,>=17
+Requires-Dist: pydantic<3,>=2.8
+Requires-Dist: PyYAML<7,>=6
+Requires-Dist: scikit-learn<2,>=1.5
+Requires-Dist: joblib<2,>=1.4
+Provides-Extra: models
+Requires-Dist: lightgbm<5,>=4.5; extra == "models"
+Requires-Dist: xgboost<4,>=2.1; extra == "models"
+Provides-Extra: gcp
+Requires-Dist: google-cloud-bigquery<4,>=3.25; extra == "gcp"
+Requires-Dist: google-cloud-bigtable<3,>=2.26; extra == "gcp"
+Requires-Dist: google-cloud-aiplatform<2,>=1.71; extra == "gcp"
+Requires-Dist: google-cloud-pubsub<3,>=2.25; extra == "gcp"
+Requires-Dist: google-cloud-storage<4,>=2.18; extra == "gcp"
+Provides-Extra: api
+Requires-Dist: fastapi<1,>=0.115; extra == "api"
+Requires-Dist: uvicorn<1,>=0.30; extra == "api"
+Provides-Extra: streaming
+Requires-Dist: apache-beam[gcp]<3,>=2.59; extra == "streaming"
+Provides-Extra: dev
+Requires-Dist: pytest<9,>=8; extra == "dev"
+Requires-Dist: ruff<1,>=0.6; extra == "dev"
+Requires-Dist: httpx<1,>=0.27; extra == "dev"
+Provides-Extra: all
+Requires-Dist: lightgbm<5,>=4.5; extra == "all"
+Requires-Dist: xgboost<4,>=2.1; extra == "all"
+Requires-Dist: google-cloud-bigquery<4,>=3.25; extra == "all"
+Requires-Dist: google-cloud-bigtable<3,>=2.26; extra == "all"
+Requires-Dist: google-cloud-aiplatform<2,>=1.71; extra == "all"
+Requires-Dist: google-cloud-pubsub<3,>=2.25; extra == "all"
+Requires-Dist: google-cloud-storage<4,>=2.18; extra == "all"
+Requires-Dist: fastapi<1,>=0.115; extra == "all"
+Requires-Dist: uvicorn<1,>=0.30; extra == "all"

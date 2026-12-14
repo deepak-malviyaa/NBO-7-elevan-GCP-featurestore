@@ -1,0 +1,2 @@
+[console_scripts]
+nbo = nbo.cli:main

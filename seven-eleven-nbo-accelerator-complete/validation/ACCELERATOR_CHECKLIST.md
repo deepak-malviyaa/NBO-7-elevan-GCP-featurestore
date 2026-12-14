@@ -1,0 +1,21 @@
+# Accelerator checklist
+
+- [ ] Historical source keys and relationships pass
+- [ ] Exposure and redemption dates are valid
+- [ ] `y_offer_redeemed_7d` uses exactly seven days
+- [ ] Post-exposure fields are excluded
+- [ ] All feature groups have timestamps and versions
+- [ ] Point-in-time leakage query returns zero rows
+- [ ] Both classes exist in train/validation/test
+- [ ] LightGBM and XGBoost use the same records and features
+- [ ] Baselines, PR-AUC, Brier, calibration and NDCG are reported
+- [ ] Cold/warm, loyalty, store and category slices are reported
+- [ ] Champion evidence is machine-readable
+- [ ] Both models register independently
+- [ ] Only champion deploys
+- [ ] Candidate generation has auditable sources
+- [ ] Hard-invalid candidates are filtered before scoring
+- [ ] Online feature freshness and defaults are enforced
+- [ ] Decision logs contain model, feature and policy versions
+- [ ] Feedback reconciles to future labels
+- [ ] Fallback, rollback and cleanup are tested

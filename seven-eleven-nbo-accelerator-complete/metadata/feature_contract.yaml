@@ -1,0 +1,32 @@
+contract_version: retail-nbo-features-v1
+entity_keys: [customer_id, offer_id, store_id]
+event_timestamp: exposed_at
+target:
+  name: y_offer_redeemed_7d
+  type: INT64
+  definition: 1 when an exposed offer is redeemed within 7 days, else 0
+features:
+  customer:
+    - {name: visit_count_30d, type: INT64, default: 0, max_age: 24h}
+    - {name: average_basket_value_30d, type: FLOAT64, default: 0.0, max_age: 24h}
+    - {name: days_since_last_visit, type: INT64, default: 999, max_age: 24h}
+    - {name: promotion_response_rate_90d, type: FLOAT64, default: 0.0, max_age: 24h}
+  customer_category:
+    - {name: category_affinity_30d, type: FLOAT64, default: 0.0, max_age: 24h}
+    - {name: category_purchase_count_30d, type: INT64, default: 0, max_age: 24h}
+  offer:
+    - {name: discount_value, type: FLOAT64, default: 0.0, max_age: 24h}
+    - {name: post_discount_margin, type: FLOAT64, default: 0.0, max_age: 24h}
+    - {name: bundle_flag, type: INT64, default: 0, max_age: 24h}
+    - {name: campaign_priority, type: INT64, default: 1, max_age: 24h}
+  customer_offer:
+    - {name: impressions_7d, type: INT64, default: 0, max_age: 24h}
+    - {name: clicks_30d, type: INT64, default: 0, max_age: 24h}
+    - {name: redemptions_90d, type: INT64, default: 0, max_age: 24h}
+  store_product:
+    - {name: quantity_available, type: INT64, default: 0, max_age: 15m}
+  session:
+    - {name: basket_item_count, type: INT64, default: 0, max_age: 120s}
+    - {name: current_basket_value, type: FLOAT64, default: 0.0, max_age: 120s}
+    - {name: basket_has_coffee, type: INT64, default: 0, max_age: 120s}
+    - {name: basket_has_beverage, type: INT64, default: 0, max_age: 120s}

@@ -1,0 +1,21 @@
+{
+  "model_name": "xgboost",
+  "version": "1.0.0",
+  "features": [
+    "visit_count_30d",
+    "average_basket_value_30d",
+    "days_since_last_visit",
+    "promotion_response_rate_90d",
+    "category_affinity_30d",
+    "category_purchase_count_30d",
+    "discount_value",
+    "post_discount_margin",
+    "bundle_flag",
+    "campaign_priority",
+    "impressions_7d",
+    "clicks_30d",
+    "redemptions_90d",
+    "quantity_available"
+  ],
+  "target": "y_offer_redeemed_7d"
+}

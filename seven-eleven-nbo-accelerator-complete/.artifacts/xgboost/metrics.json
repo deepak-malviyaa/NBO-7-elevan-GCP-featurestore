@@ -1,0 +1,59 @@
+{
+  "validation": {
+    "rows": 2040,
+    "pr_auc": 0.2992794034800848,
+    "roc_auc": 0.5408101731726537,
+    "log_loss": 0.6765793561935425,
+    "brier": 0.24184319376945496,
+    "calibration_error": 0.1885,
+    "ndcg_at_5": 0.7677,
+    "precision_at_1": 0.2869,
+    "recall_at_5": 0.9894,
+    "top_1_accuracy": 0.2869,
+    "offer_coverage": 1.0,
+    "segments": {
+      "cold_customer": {
+        "False": 0.297,
+        "True": 0.3445
+      },
+      "loyalty_tier": {
+        "BRONZE": 0.2974,
+        "GOLD": 0.3936,
+        "SILVER": 0.2909
+      },
+      "category": {
+        "BAKERY": 0.3345,
+        "BEVERAGES": 0.2775,
+        "BISCUITS": 0.3425,
+        "COFFEE": 0.2925,
+        "READY_MEAL": 0.2658,
+        "SNACKS": 0.2869
+      },
+      "store_id": {
+        "S001": 0.2862,
+        "S002": 0.2987,
+        "S003": 0.3806,
+        "S004": 0.3066,
+        "S005": 0.2685,
+        "S006": 0.3032,
+        "S007": 0.3272,
+        "S008": 0.3036,
+        "S009": 0.3522,
+        "S010": 0.3358
+      }
+    }
+  },
+  "test": {
+    "rows": 1920,
+    "pr_auc": 0.30770404302962895,
+    "roc_auc": 0.5393666129898014,
+    "log_loss": 0.676581084728241,
+    "brier": 0.24184094369411469,
+    "calibration_error": 0.1823,
+    "ndcg_at_5": 0.8006,
+    "precision_at_1": 0.3106,
+    "recall_at_5": 0.9955,
+    "top_1_accuracy": 0.3106,
+    "offer_coverage": 1.0
+  }
+}
